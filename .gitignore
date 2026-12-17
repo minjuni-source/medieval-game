@@ -1,0 +1,4 @@
+# 블렌더 자동 백업
+*.blend1
+*.blend2
+.DS_Store
